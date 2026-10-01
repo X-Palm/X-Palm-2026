@@ -413,9 +413,10 @@ results_dir/
 @article{seyedmohammadi2026x,
   title={X-Palm: Paired Multispectral-to-Smartphone Dataset for Cross-Domain Palmprint Authentication},
   author={Seyedmohammadi, Jamal and Ng, Pai Chet and Genovese, Angelo and Chi, Zhixiang and Lee, Jeannie and Plataniotis, Konstantinos N},
-  journal={arXiv preprint arXiv:2606.08437},
+  booktitle = {Advances in Neural Information Processing Systems Evaluations \& Datasets Track},
   year={2026}
 }
+
 ```
 
 ## License
